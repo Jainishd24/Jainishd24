@@ -1,100 +1,76 @@
-<h1 align="center">Hi , I'm Jainish Devpura</h1>
-
-<h3 align="center">Full Stack Developer • AI Engineer • Final Year B.Tech CSE Student</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+Engineer;React+%7C+Next.js+%7C+Node.js;Building+AI-Powered+Applications;Open+Source+Enthusiast" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Jainishd24"><img src="https://komarev.com/ghpvc/?username=Jainishd24&label=Profile+Views&color=0e75b6&style=flat" /></a>
-</p>
-
----
-
-# 💫 About Me
-
-- 🎓 Final Year **B.Tech Computer Science** student at **NMIMS Shirpur**
-- 💻 Passionate about **Full Stack Development** and **Artificial Intelligence**
-- 🚀 Building scalable web applications, REST APIs, and AI-powered solutions
-- 🤖 Exploring **LLMs, LangGraph, Multi-Agent AI, and Intelligent Systems**
-- 🌱 Currently improving my skills in modern backend architecture and AI engineering
-- 📫 Reach me at **jainishdevpura24@gmail.com**
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://portfolio-theta-ruddy-65.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/jainish-devpura">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:jainishdevpura24@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
   <a href="https://github.com/Jainishd24">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=922&text=Hi%2C%20I'm%20Jainish%20Devpura%20%F0%9F%91%8B" alt="Hi, I&#39;m Jainish Devpura 👋" />
   </a>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Final%20Year%20Computer%20Science%20Student%20%7C%20Full%20Stack%20%26%20AI%20Developer;Building%20scalable%20web%20apps%2C%20AI%20solutions%2C%20and%20open-source%20projects%20%F0%9F%9A%80" alt="Typing headlines" />
+</p>
 
-# 💻 Tech Stack
+### 🚀 About Me
+
+Final Year Computer Science student passionate about Full Stack Development, AI, and Backend Engineering. I enjoy building scalable web applications, AI-powered solutions, and REST APIs while continuously learning modern technologies and contributing to open-source projects.
+
+🔭 &nbsp;I'm currently working on **Multi-Agent AI Workspace (Next.js + LangGraph + OpenAI) and scalable full-stack applications.**  
+🌱 &nbsp;I'm currently learning **Generative AI, Agentic AI, System Design, Docker, and Cloud Technologies.**  
+👯 &nbsp;I'm looking to collaborate on **Open-source AI projects, Full Stack applications, and developer tools.**  
+🤔 &nbsp;I'm looking for help with **LLM optimization, multi-agent architectures, and scalable cloud deployments.**  
+💬 &nbsp;Ask me about **React, Next.js, Node.js, Express.js, MongoDB, Python, REST APIs, AI, and Git.**  
+😄 &nbsp;Pronouns: **he/him**  
+⚡ &nbsp;Fun fact: **I love turning ideas into real-world applications that solve practical problems.**
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
+
+### 🔗 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/jainish-devpura/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-theta-ruddy-65.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:jainishdevpura24@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,html,css,react,nextjs,nodejs,express,mongodb,mysql,supabase,docker,git,github,aws,gcp,postman,vscode&perline=7"/>
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Jainishd24&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Jainishd24&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jainishd24&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ---
-
-# 📊 GitHub Stats
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Jainishd24&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jainishd24&theme=tokyo-night&hide_border=true"/>
-</p>
-
-
-
-# 🚀 Featured Projects
-
-### 🤖 AgentForge AI
-A modern multi-agent AI workspace built using **Next.js, LangGraph, and OpenAI** for intelligent workflow automation.
-
-### ⚖️ Judgment Law AI
-AI-powered legal judgment analysis platform using **NLP** to summarize and analyze legal documents.
-
-### 📧 OpenEnv Email Triage
-LLM-powered email classification and summarization platform built with **FastAPI, Docker, and OpenAI**.
-
-### ✅ Scalable Task Management API
-REST API with **JWT Authentication, RBAC, Stripe Integration, and MongoDB**.
-
-### 🧠 Mental Vital Index
-AI-powered mental wellness assessment application developed during the **NxtWave GenAI Buildathon**.
-
-### 🆔 UIDAI Hackathon
-Secure digital identity verification platform focused on authentication and user experience.
-
----
-
-# 📜 Certifications
-
-- 🏅 McKinsey Forward Program
-- 🏅 Google Vertex AI Prompt Design
-- 🏅 AWS Cloud Job Simulation
-- 🏅 NxtWave GenAI Buildathon
-
----
-
-
-⭐ **Thanks for visiting my profile! Feel free to connect and collaborate.**
+<p align="center"><i>⭐️ From <a href="https://github.com/Jainishd24">Jainishd24</a></i></p>
